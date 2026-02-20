@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minha Página Oficial</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(-45deg, #0f0f0f, #1a1a1a, #111, #000);
+    background-size: 400% 400%;
+    animation: backgroundMove 10s ease infinite;
+    color:white;
+}
+
+@keyframes backgroundMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container{
+    text-align:center;
+    animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+h1{
+    margin-bottom:30px;
+    font-size:28px;
+    letter-spacing:2px;
+}
+
+.buttons{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.btn{
+    padding:15px 40px;
+    border:none;
+    border-radius:50px;
+    font-size:18px;
+    cursor:pointer;
+    text-decoration:none;
+    color:white;
+    transition:0.4s;
+    position:relative;
+    overflow:hidden;
+}
+
+.btn::before{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:100%;
+    left:0;
+    top:0;
+    background:rgba(255,255,255,0.2);
+    transition:0.4s;
+}
+
+.btn:hover::before{
+    width:100%;
+}
+
+.youtube{
+    background:#ff0000;
+}
+
+.tiktok{
+    background: linear-gradient(45deg,#25f4ee,#fe2c55);
+}
+
+.whatsapp{
+    background:#25d366;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px rgba(255,255,255,0.2);
+}
+
+footer{
+    margin-top:40px;
+    font-size:14px;
+    opacity:0.6;
+}
+
+@media(max-width:500px){
+    h1{
+        font-size:22px;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>SEJA EM VINDO!</h1>
+
+    <div class="buttons">
+        <a href="https://www.youtube.com/@BlackzinhoTx" target="_blank" class="btn youtube">Meu Canal No YouTube BlackzinhoTx</a>
+        
+        <a href="https://whatsapp.com/channel/0029Vb6lOwoBfxo0i11UeJ3W" target="_blank" class="btn whatsapp">Grupo Dos Inscritos WhatsApp</a>
+    </div>
+
+    <footer>
+        © 2026 - Todos os direitos reservados!
+    </footer>
+</div>
+
+</body>
+</html>
